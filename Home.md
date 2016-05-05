@@ -1,4 +1,4 @@
-# Best practices for managing repositories
+## Best practices for repo management
 
 ### Standard Branches
 
