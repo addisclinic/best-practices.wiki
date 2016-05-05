@@ -4,18 +4,18 @@
 
 * Master
 * Dev - > Branched from Master
-* version/<name>
-* version/<name>-dev -> Branched from version/<name>
+* version/&lt;name&gt;
+* version/&lt;name&gt;-dev -> Branched from version/&lt;name&gt;
 
 ### Bug Fixes
 
-* Create bug-fix/<name> branch
+* Create bug-fix/&lt;name&gt; branch
 * Submit merge request for review with bug fix notes
 * Review merge request and merge branch
 
 ### New Features
 
-* Create feature/<name> branch
+* Create feature/&lt;name&gt; branch
 * Submit merge request for review with feature notes
 * Review feature request and merge branch
 
