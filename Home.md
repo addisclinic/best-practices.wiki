@@ -4,6 +4,8 @@
 
 * Master
 * Dev - > Branched from Master
+* version/<name>
+* version/<name>-dev -> Branched from version/<name>
 
 ### Bug Fixes
 
